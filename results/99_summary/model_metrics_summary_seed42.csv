@@ -1,0 +1,7 @@
+model,checkpoint_file,track,resolution_px,n_species,class_weighting,checkpoint_metric,epochs_trained,best_epoch,best_val_OA,best_val_BalAcc,best_val_loss,best_train_OA,best_train_loss,note
+baseline_full_256,simpleview_baseline_full_best.pth,full,256,33,,OA,16,16,0.7964,0.6707,0.6594,0.9433,0.2078,plain? CE baseline full 33sp @256
+baseline_full_512,simpleview_baseline_full_512_best.pth,full,512,33,,OA,17,17,0.8447,0.7451,0.4948,0.9437,0.21,CE baseline full 33sp @512 (leaderboard baseline)
+baseline_subset_512_plain,simpleview_baseline_subset_512_plain_best.pth,subset,512,27,False,BalAcc,4,4,0.7954,0.5855,0.6732,0.8048,0.6497,"plain CE, 27sp"
+baseline_subset_512_weighted,simpleview_baseline_subset_512_weighted_best.pth,subset,512,27,True,BalAcc,14,14,0.8033,0.7477,0.71,0.8723,0.3469,"weighted CE, 27sp (subset baseline)"
+regional_subset_512,simpleview_regional_subset_512_best.pth,subset,512,27,True,BalAcc,17,17,0.8507,0.7839,0.5777,0.9198,0.1921,weighted CE + forest_type + country embeddings
+height_full_512,simpleview_height_full_512_best.pth,full,512,33,,BalAcc,14,14,0.8246,0.7391,0.5526,0.894,0.3399,"weighted? + tree height injection, 33sp"

@@ -1,0 +1,76 @@
+true,predicted,n_trees,confusion_%,separability,min_n,min_datasets
+Acer_campestre,Corylus_avellana,1,50.0,not separable,12,1
+Acer_campestre,Quercus_petraea,1,50.0,not separable,12,2
+Pinus_pinaster,Pinus_nigra,3,30.0,not separable,103,1
+Quercus_rubra,Fagus_sylvatica,4,28.6,not separable,160,3
+Larix_decidua,Fagus_sylvatica,2,28.6,not separable,78,4
+Larix_decidua,Pseudotsuga_menziesii,2,28.6,not separable,78,4
+Prunus_avium,Carpinus_betulus,1,25.0,not separable,42,1
+Populus_deltoides,Populus_tremuloides,1,20.0,not separable,58,1
+Populus_deltoides,Betula_pendula,1,20.0,separable: country only,58,1
+Acer_saccharum,Pinus_resinosa,2,18.2,not separable,110,1
+Quercus_faginea,Quercus_ilex,17,16.8,not separable,299,1
+Larix_decidua,Abies_alba,1,14.3,not separable,78,4
+Quercus_robur,Quercus_rubra,2,11.1,not separable,160,3
+Quercus_ilex,Quercus_faginea,3,10.3,not separable,299,1
+Fraxinus_excelsior,Crataegus_monogyna,1,10.0,not separable,14,1
+Fraxinus_excelsior,Acer_pseudoplatanus,1,10.0,not separable,94,3
+Fraxinus_excelsior,Betula_pendula,1,10.0,not separable,94,4
+Fraxinus_excelsior,Carpinus_betulus,1,10.0,not separable,94,2
+Fraxinus_excelsior,Fagus_sylvatica,1,10.0,not separable,94,4
+Abies_alba,Pinus_sylvestris,1,9.1,not separable,106,5
+Abies_alba,Pseudotsuga_menziesii,1,9.1,not separable,106,4
+Fagus_sylvatica,Carpinus_betulus,10,8.7,not separable,182,2
+Quercus_rubra,Corylus_avellana,1,7.1,separable: country only,48,1
+Quercus_rubra,Quercus_petraea,1,7.1,not separable,160,2
+Acer_pseudoplatanus,Fraxinus_excelsior,4,7.1,not separable,94,3
+Quercus_rubra,Carpinus_betulus,1,7.1,not separable,160,2
+Quercus_faginea,Pinus_nigra,7,6.9,not separable,464,1
+Quercus_petraea,Quercus_robur,2,5.7,not separable,190,2
+Carpinus_betulus,Fagus_sylvatica,1,5.6,not separable,182,2
+Quercus_robur,Fagus_sylvatica,1,5.6,not separable,190,4
+Quercus_robur,Fraxinus_excelsior,1,5.6,not separable,94,4
+Acer_pseudoplatanus,Fagus_sylvatica,3,5.4,not separable,576,3
+Betula_pendula,Pinus_sylvestris,3,5.4,not separable,572,5
+Pinus_nigra,Quercus_ilex,2,4.3,not separable,299,1
+Acer_pseudoplatanus,Carpinus_betulus,2,3.6,not separable,182,2
+Pinus_sylvestris,Pinus_nigra,11,3.6,not separable,464,1
+Fagus_sylvatica,Quercus_petraea,4,3.5,not separable,361,2
+Picea_abies,Betula_pendula,5,3.2,not separable,572,5
+Picea_abies,Pseudotsuga_menziesii,5,3.2,not separable,618,4
+Quercus_petraea,Fagus_sylvatica,1,2.9,not separable,361,2
+Quercus_petraea,Pseudotsuga_menziesii,1,2.9,not separable,361,2
+Quercus_petraea,Picea_abies,1,2.9,not separable,361,2
+Quercus_petraea,Carpinus_betulus,1,2.9,not separable,182,2
+Pinus_sylvestris,Betula_pendula,7,2.3,not separable,572,5
+Pinus_nigra,Quercus_faginea,1,2.2,not separable,464,1
+Pinus_nigra,Pinus_sylvestris,1,2.2,not separable,464,1
+Pinus_sylvestris,Picea_abies,6,2.0,not separable,1595,8
+Picea_abies,Fagus_sylvatica,3,1.9,not separable,1167,4
+Betula_pendula,Picea_abies,1,1.8,not separable,572,5
+Acer_pseudoplatanus,Quercus_rubra,1,1.8,not separable,160,3
+Betula_pendula,Fagus_sylvatica,1,1.8,not separable,572,4
+Betula_pendula,Quercus_robur,1,1.8,not separable,190,5
+Pseudotsuga_menziesii,Fagus_sylvatica,1,1.7,not separable,618,4
+Pseudotsuga_menziesii,Abies_alba,1,1.7,not separable,106,4
+Pseudotsuga_menziesii,Quercus_rubra,1,1.7,not separable,160,3
+Pseudotsuga_menziesii,Picea_abies,1,1.7,not separable,618,4
+Pinus_sylvestris,Pinus_pinaster,5,1.7,not separable,103,1
+Pseudotsuga_menziesii,Pinus_sylvestris,1,1.7,not separable,618,4
+Picea_abies,Fraxinus_excelsior,2,1.3,not separable,94,4
+Pinus_sylvestris,Pseudotsuga_menziesii,4,1.3,not separable,618,4
+Pinus_sylvestris,Larix_decidua,3,1.0,not separable,78,4
+Pinus_sylvestris,Quercus_faginea,3,1.0,not separable,1014,1
+Fagus_sylvatica,Fraxinus_excelsior,1,0.9,not separable,94,4
+Fagus_sylvatica,Acer_campestre,1,0.9,not separable,12,2
+Fagus_sylvatica,Acer_pseudoplatanus,1,0.9,not separable,576,3
+Pinus_sylvestris,Fagus_sylvatica,2,0.7,not separable,1167,4
+Picea_abies,Populus_deltoides,1,0.6,separable: country only,58,1
+Picea_abies,Carpinus_betulus,1,0.6,not separable,182,2
+Picea_abies,Larix_decidua,1,0.6,not separable,78,4
+Picea_abies,Pinus_sylvestris,1,0.6,not separable,1595,8
+Picea_abies,Abies_alba,1,0.6,not separable,106,5
+Pinus_sylvestris,Acer_saccharum,1,0.3,separable: country only,110,1
+Pinus_sylvestris,Acer_pseudoplatanus,1,0.3,not separable,576,3
+Pinus_sylvestris,Quercus_ilex,1,0.3,not separable,299,1
+Pinus_sylvestris,Pinus_contorta,1,0.3,separable: country only,322,1

@@ -1,0 +1,703 @@
+true,predicted,confusion_%,separability,min_n,min_datasets
+Acer campestre,Corylus avellana,50.0,not separable,12,1
+Acer campestre,Quercus petraea,50.0,not separable,12,2
+Pinus pinaster,Pinus nigra,30.0,not separable,103,1
+Larix decidua,Pseudotsuga menziesii,28.6,not separable,78,4
+Larix decidua,Fagus sylvatica,28.6,not separable,78,4
+Corylus avellana,Acer pseudoplatanus,25.0,not separable,48,1
+Prunus avium,Carpinus betulus,25.0,not separable,42,1
+Quercus ilex,Quercus faginea,24.1,not separable,299,1
+Fraxinus excelsior,Corylus avellana,20.0,not separable,48,1
+Populus deltoides,Populus tremuloides,20.0,not separable,58,1
+Populus deltoides,Betula pendula,20.0,separable: country only,58,1
+Larix decidua,Abies alba,14.3,not separable,78,4
+Larix decidua,Acer saccharum,14.3,separable: country only,78,1
+Quercus rubra,Fagus sylvatica,14.3,not separable,160,3
+Quercus faginea,Quercus ilex,12.9,not separable,299,1
+Fraxinus excelsior,Fagus sylvatica,10.0,not separable,94,4
+Fraxinus excelsior,Carpinus betulus,10.0,not separable,94,2
+Fraxinus excelsior,Acer pseudoplatanus,10.0,not separable,94,3
+Pinus pinaster,Populus tremuloides,10.0,separable: forest type,103,1
+Fraxinus excelsior,Betula pendula,10.0,not separable,94,4
+Fagus sylvatica,Carpinus betulus,9.6,not separable,182,2
+Abies alba,Acer campestre,9.1,not separable,12,2
+Abies alba,Picea abies,9.1,not separable,106,5
+Quercus petraea,Prunus avium,8.6,not separable,42,1
+Quercus rubra,Betula pendula,7.1,not separable,160,3
+Quercus rubra,Corylus avellana,7.1,separable: country only,48,1
+Quercus rubra,Quercus petraea,7.1,not separable,160,2
+Pinus nigra,Quercus faginea,6.5,not separable,464,1
+Picea abies,Betula pendula,6.4,not separable,572,5
+Pinus resinosa,Pinus sylvestris,6.2,separable: country only,168,1
+Carpinus betulus,Prunus avium,5.6,not separable,42,1
+Quercus robur,Fagus sylvatica,5.6,not separable,190,4
+Carpinus betulus,Acer saccharum,5.6,separable: country only,110,1
+Carpinus betulus,Fagus sylvatica,5.6,not separable,182,2
+Carpinus betulus,Acer campestre,5.6,not separable,12,2
+Quercus robur,Acer pseudoplatanus,5.6,not separable,190,3
+Quercus robur,Quercus rubra,5.6,not separable,160,3
+Quercus robur,Populus tremuloides,5.6,separable: forest type,108,1
+Acer pseudoplatanus,Fraxinus excelsior,5.4,not separable,94,3
+Picea abies,Pseudotsuga menziesii,5.1,not separable,618,4
+Pinus sylvestris,Pinus nigra,4.6,not separable,464,1
+Pinus sylvestris,Betula pendula,4.6,not separable,572,5
+Pinus nigra,Quercus ilex,4.3,not separable,299,1
+Fagus sylvatica,Prunus avium,4.3,not separable,42,1
+Fagus sylvatica,Quercus petraea,4.3,not separable,361,2
+Betula pendula,Acer saccharum,3.6,separable: country only,110,1
+Acer pseudoplatanus,Betula pendula,3.6,not separable,572,3
+Acer pseudoplatanus,Acer saccharum,3.6,separable: country only,110,1
+Betula pendula,Acer pseudoplatanus,3.6,not separable,572,3
+Fagus sylvatica,Acer campestre,3.5,not separable,12,2
+Pseudotsuga menziesii,Pinus sylvestris,3.3,not separable,618,4
+Pseudotsuga menziesii,Picea abies,3.3,not separable,618,4
+Pinus contorta,Pinus sylvestris,3.1,separable: country only,322,1
+Pinus contorta,Acer pseudoplatanus,3.1,separable: forest type,322,1
+Pinus contorta,Pinus resinosa,3.1,separable: forest type,168,1
+Pinus contorta,Betula pendula,3.1,separable: country only,322,1
+Quercus petraea,Fagus sylvatica,2.9,not separable,361,2
+Quercus petraea,Quercus robur,2.9,not separable,190,2
+Quercus petraea,Picea abies,2.9,not separable,361,2
+Quercus petraea,Acer pseudoplatanus,2.9,not separable,361,2
+Quercus petraea,Pseudotsuga menziesii,2.9,not separable,361,2
+Pinus nigra,Quercus robur,2.2,separable: forest type,190,1
+Pinus sylvestris,Pseudotsuga menziesii,2.0,not separable,618,4
+Quercus faginea,Pinus nigra,2.0,not separable,464,1
+Picea abies,Fagus sylvatica,1.9,not separable,1167,4
+Acer pseudoplatanus,Quercus rubra,1.8,not separable,160,3
+Betula pendula,Corylus avellana,1.8,separable: country only,48,1
+Betula pendula,Fagus sylvatica,1.8,not separable,572,4
+Betula pendula,Picea abies,1.8,not separable,572,5
+Acer pseudoplatanus,Fagus sylvatica,1.8,not separable,576,3
+Betula pendula,Pinus sylvestris,1.8,not separable,572,5
+Betula pendula,Quercus robur,1.8,not separable,190,5
+Acer pseudoplatanus,Acer campestre,1.8,not separable,12,2
+Pseudotsuga menziesii,Quercus rubra,1.7,not separable,160,3
+Pseudotsuga menziesii,Betula pendula,1.7,not separable,572,4
+Pseudotsuga menziesii,Acer saccharum,1.7,separable: country only,110,1
+Picea abies,Pinus radiata,1.3,separable: country only,97,1
+Quercus faginea,Populus deltoides,1.0,separable: forest type,58,1
+Quercus faginea,Quercus petraea,1.0,separable: forest type,361,1
+Quercus faginea,Acer pseudoplatanus,1.0,separable: forest type,576,1
+Pinus sylvestris,Quercus faginea,1.0,not separable,1014,1
+Quercus faginea,Acer saccharum,1.0,separable: forest type,110,1
+Fagus sylvatica,Quercus rubra,0.9,not separable,160,3
+Fagus sylvatica,Quercus robur,0.9,not separable,190,4
+Fagus sylvatica,Pseudotsuga menziesii,0.9,not separable,618,4
+Fagus sylvatica,Abies alba,0.9,not separable,106,4
+Fagus sylvatica,Acer pseudoplatanus,0.9,not separable,576,3
+Fagus sylvatica,Fraxinus excelsior,0.9,not separable,94,4
+Fagus sylvatica,Larix decidua,0.9,not separable,78,4
+Pinus sylvestris,Populus tremuloides,0.7,separable: country only,108,1
+Pinus sylvestris,Larix decidua,0.7,not separable,78,4
+Pinus sylvestris,Picea abies,0.7,not separable,1595,8
+Pinus sylvestris,Pinus contorta,0.7,separable: country only,322,1
+Pinus sylvestris,Acer pseudoplatanus,0.7,not separable,576,3
+Pinus sylvestris,Pinus pinaster,0.7,not separable,103,1
+Picea abies,Pinus contorta,0.6,separable: country only,322,1
+Picea abies,Acer campestre,0.6,not separable,12,2
+Picea abies,Quercus petraea,0.6,not separable,361,2
+Picea abies,Prunus avium,0.6,not separable,42,1
+Pinus sylvestris,Quercus robur,0.3,not separable,190,7
+Pinus sylvestris,Fagus sylvatica,0.3,not separable,1167,4
+Pinus sylvestris,Quercus ilex,0.3,not separable,299,1
+Pinus sylvestris,Pinus radiata,0.3,separable: country only,97,1
+Pinus sylvestris,Acer saccharum,0.3,separable: country only,110,1
+Pinus sylvestris,Abies alba,0.3,not separable,106,5
+Pinus sylvestris,Pinus resinosa,0.3,separable: country only,168,1
+Pinus sylvestris,Quercus rubra,0.3,not separable,160,3
+Populus deltoides,Quercus rubra,0.0,separable: forest type,58,1
+Populus tremuloides,Abies alba,0.0,separable: country only,106,1
+Populus deltoides,Quercus robur,0.0,separable: forest type,58,1
+Populus tremuloides,Acer campestre,0.0,separable: forest type,12,1
+Populus tremuloides,Acer pseudoplatanus,0.0,separable: forest type,108,1
+Populus tremuloides,Acer saccharum,0.0,separable: forest type,108,1
+Pinus radiata,Crataegus monogyna,0.0,separable: country only,14,1
+Populus deltoides,Picea abies,0.0,separable: country only,58,1
+Populus deltoides,Pinus contorta,0.0,not separable,58,1
+Pinus radiata,Pinus contorta,0.0,separable: forest type,97,1
+Populus deltoides,Pinus nigra,0.0,separable: forest type,58,1
+Populus deltoides,Pinus pinaster,0.0,separable: forest type,58,1
+Pinus radiata,Picea abies,0.0,separable: country only,97,1
+Populus deltoides,Pinus radiata,0.0,separable: forest type,58,1
+Populus deltoides,Pinus resinosa,0.0,separable: forest type,58,1
+Populus deltoides,Quercus faginea,0.0,separable: forest type,58,1
+Pinus radiata,Larix decidua,0.0,separable: country only,78,1
+Populus deltoides,Prunus avium,0.0,separable: forest type,42,1
+Populus deltoides,Pseudotsuga menziesii,0.0,separable: forest type,58,1
+Pinus radiata,Fraxinus excelsior,0.0,separable: country only,94,1
+Pinus radiata,Fagus sylvatica,0.0,separable: country only,97,1
+Populus tremuloides,Betula pendula,0.0,separable: country only,108,1
+Populus deltoides,Quercus ilex,0.0,separable: forest type,58,1
+Populus deltoides,Quercus petraea,0.0,separable: forest type,58,1
+Populus deltoides,Pinus sylvestris,0.0,separable: country only,58,1
+Pinus pinaster,Pinus sylvestris,0.0,not separable,103,1
+Populus tremuloides,Populus deltoides,0.0,not separable,58,1
+Pinus pinaster,Prunus avium,0.0,separable: forest type,42,1
+Populus tremuloides,Pinus sylvestris,0.0,separable: country only,108,1
+Populus tremuloides,Pinus resinosa,0.0,separable: forest type,108,1
+Pinus pinaster,Pseudotsuga menziesii,0.0,separable: forest type,103,1
+Pinus pinaster,Quercus faginea,0.0,not separable,103,1
+Pinus pinaster,Quercus ilex,0.0,not separable,103,1
+Populus tremuloides,Pinus radiata,0.0,separable: forest type,97,1
+Populus tremuloides,Pinus pinaster,0.0,separable: forest type,103,1
+Populus tremuloides,Pinus nigra,0.0,separable: forest type,108,1
+Populus tremuloides,Pinus contorta,0.0,not separable,108,1
+Populus tremuloides,Picea abies,0.0,separable: country only,108,1
+Populus tremuloides,Larix decidua,0.0,separable: forest type,78,1
+Pinus radiata,Acer saccharum,0.0,separable: country only,97,1
+Pinus pinaster,Quercus robur,0.0,separable: forest type,103,1
+Pinus pinaster,Quercus rubra,0.0,separable: forest type,103,1
+Populus tremuloides,Fraxinus excelsior,0.0,separable: country only,94,1
+Populus tremuloides,Fagus sylvatica,0.0,separable: forest type,108,1
+Pinus radiata,Abies alba,0.0,separable: country only,97,1
+Pinus radiata,Acer campestre,0.0,separable: country only,12,1
+Pinus radiata,Acer pseudoplatanus,0.0,separable: country only,97,1
+Populus tremuloides,Crataegus monogyna,0.0,separable: forest type,14,1
+Populus tremuloides,Corylus avellana,0.0,separable: forest type,48,1
+Pinus radiata,Pinus nigra,0.0,separable: forest type,97,1
+Populus tremuloides,Carpinus betulus,0.0,separable: forest type,108,1
+Pinus radiata,Betula pendula,0.0,separable: country only,97,1
+Pinus radiata,Carpinus betulus,0.0,separable: country only,97,1
+Pinus radiata,Corylus avellana,0.0,separable: country only,48,1
+Pinus pinaster,Quercus petraea,0.0,separable: forest type,103,1
+Pinus sylvestris,Populus deltoides,0.0,separable: country only,58,1
+Pinus resinosa,Carpinus betulus,0.0,separable: country only,168,1
+Pinus resinosa,Corylus avellana,0.0,separable: country only,48,1
+Pinus resinosa,Crataegus monogyna,0.0,separable: country only,14,1
+Pinus resinosa,Fagus sylvatica,0.0,separable: country only,168,1
+Pinus resinosa,Fraxinus excelsior,0.0,separable: country only,94,1
+Pinus resinosa,Larix decidua,0.0,separable: country only,78,1
+Pinus resinosa,Picea abies,0.0,separable: country only,168,1
+Pinus sylvestris,Fraxinus excelsior,0.0,not separable,94,4
+Pinus resinosa,Pinus contorta,0.0,separable: forest type,168,1
+Pinus resinosa,Pinus nigra,0.0,separable: forest type,168,1
+Pinus resinosa,Pinus pinaster,0.0,separable: forest type,103,1
+Pinus radiata,Populus deltoides,0.0,separable: forest type,58,1
+Pinus sylvestris,Crataegus monogyna,0.0,separable: country only,14,1
+Pinus resinosa,Populus deltoides,0.0,separable: forest type,58,1
+Pinus sylvestris,Corylus avellana,0.0,separable: country only,48,1
+Pinus sylvestris,Carpinus betulus,0.0,not separable,182,2
+Pinus resinosa,Populus tremuloides,0.0,separable: forest type,108,1
+Pinus resinosa,Prunus avium,0.0,separable: country only,42,1
+Pinus sylvestris,Acer campestre,0.0,not separable,12,2
+Pinus resinosa,Quercus rubra,0.0,separable: country only,160,1
+Pinus resinosa,Pseudotsuga menziesii,0.0,separable: country only,168,1
+Pinus resinosa,Quercus robur,0.0,separable: country only,168,1
+Pinus resinosa,Quercus petraea,0.0,separable: country only,168,1
+Pinus resinosa,Quercus faginea,0.0,separable: forest type,168,1
+Pinus resinosa,Quercus ilex,0.0,separable: forest type,168,1
+Pinus resinosa,Pinus radiata,0.0,separable: country only,97,1
+Pinus radiata,Pinus pinaster,0.0,separable: forest type,97,1
+Populus deltoides,Larix decidua,0.0,separable: forest type,58,1
+Pinus radiata,Pinus resinosa,0.0,separable: country only,97,1
+Populus deltoides,Fraxinus excelsior,0.0,separable: country only,58,1
+Populus deltoides,Fagus sylvatica,0.0,separable: forest type,58,1
+Populus deltoides,Crataegus monogyna,0.0,separable: forest type,14,1
+Pinus radiata,Pinus sylvestris,0.0,separable: country only,97,1
+Populus deltoides,Corylus avellana,0.0,separable: forest type,48,1
+Populus deltoides,Carpinus betulus,0.0,separable: forest type,58,1
+Pinus radiata,Populus tremuloides,0.0,separable: forest type,97,1
+Pinus radiata,Prunus avium,0.0,separable: country only,42,1
+Pinus radiata,Pseudotsuga menziesii,0.0,separable: country only,97,1
+Pinus radiata,Quercus faginea,0.0,separable: forest type,97,1
+Pinus resinosa,Betula pendula,0.0,separable: country only,168,1
+Populus deltoides,Acer pseudoplatanus,0.0,separable: forest type,58,1
+Populus deltoides,Acer campestre,0.0,separable: forest type,12,1
+Populus deltoides,Abies alba,0.0,separable: country only,58,1
+Pinus sylvestris,Quercus petraea,0.0,not separable,361,2
+Pinus radiata,Quercus ilex,0.0,separable: forest type,97,1
+Pinus radiata,Quercus petraea,0.0,separable: country only,97,1
+Pinus radiata,Quercus robur,0.0,separable: country only,97,1
+Pinus radiata,Quercus rubra,0.0,separable: country only,97,1
+Pinus resinosa,Abies alba,0.0,separable: country only,106,1
+Pinus resinosa,Acer campestre,0.0,separable: country only,12,1
+Pinus sylvestris,Prunus avium,0.0,not separable,42,1
+Pinus resinosa,Acer pseudoplatanus,0.0,separable: country only,168,1
+Pinus resinosa,Acer saccharum,0.0,not separable,110,1
+Populus deltoides,Acer saccharum,0.0,separable: forest type,58,1
+Quercus petraea,Corylus avellana,0.0,separable: country only,48,1
+Quercus petraea,Crataegus monogyna,0.0,separable: country only,14,1
+Quercus petraea,Fraxinus excelsior,0.0,not separable,94,2
+Quercus petraea,Larix decidua,0.0,not separable,78,2
+Quercus petraea,Pinus contorta,0.0,separable: forest type,322,1
+Quercus petraea,Pinus nigra,0.0,separable: forest type,361,1
+Quercus petraea,Pinus pinaster,0.0,separable: forest type,103,1
+Quercus petraea,Pinus radiata,0.0,separable: country only,97,1
+Quercus petraea,Pinus resinosa,0.0,separable: country only,168,1
+Pinus pinaster,Populus deltoides,0.0,separable: forest type,58,1
+Quercus petraea,Populus deltoides,0.0,separable: forest type,58,1
+Quercus petraea,Populus tremuloides,0.0,separable: forest type,108,1
+Abies alba,Pinus nigra,0.0,separable: forest type,106,1
+Quercus petraea,Quercus faginea,0.0,separable: forest type,361,1
+Quercus petraea,Quercus ilex,0.0,separable: forest type,299,1
+Quercus petraea,Quercus rubra,0.0,not separable,160,2
+Quercus robur,Abies alba,0.0,not separable,106,5
+Quercus robur,Acer campestre,0.0,not separable,12,2
+Quercus robur,Acer saccharum,0.0,separable: country only,110,1
+Quercus petraea,Pinus sylvestris,0.0,not separable,361,2
+Quercus ilex,Fraxinus excelsior,0.0,separable: forest type,94,1
+Quercus ilex,Larix decidua,0.0,separable: forest type,78,1
+Quercus ilex,Picea abies,0.0,separable: forest type,299,1
+Quercus ilex,Pinus contorta,0.0,separable: forest type,299,1
+Quercus ilex,Pinus nigra,0.0,not separable,299,1
+Quercus ilex,Pinus pinaster,0.0,not separable,103,1
+Quercus ilex,Pinus radiata,0.0,separable: forest type,97,1
+Quercus ilex,Pinus resinosa,0.0,separable: forest type,168,1
+Quercus ilex,Pinus sylvestris,0.0,not separable,299,1
+Quercus petraea,Carpinus betulus,0.0,not separable,182,2
+Quercus ilex,Populus tremuloides,0.0,separable: forest type,108,1
+Quercus ilex,Prunus avium,0.0,separable: forest type,42,1
+Quercus ilex,Pseudotsuga menziesii,0.0,separable: forest type,299,1
+Quercus ilex,Quercus petraea,0.0,separable: forest type,299,1
+Quercus ilex,Quercus robur,0.0,separable: forest type,190,1
+Quercus ilex,Quercus rubra,0.0,separable: forest type,160,1
+Quercus petraea,Abies alba,0.0,not separable,106,2
+Quercus petraea,Acer campestre,0.0,not separable,12,2
+Quercus petraea,Acer saccharum,0.0,separable: country only,110,1
+Quercus petraea,Betula pendula,0.0,not separable,361,2
+Quercus ilex,Populus deltoides,0.0,separable: forest type,58,1
+Quercus rubra,Acer pseudoplatanus,0.0,not separable,160,3
+Quercus rubra,Acer saccharum,0.0,separable: country only,110,1
+Quercus rubra,Carpinus betulus,0.0,not separable,160,2
+Quercus rubra,Crataegus monogyna,0.0,separable: country only,14,1
+Quercus rubra,Fraxinus excelsior,0.0,not separable,94,3
+Quercus rubra,Larix decidua,0.0,not separable,78,3
+Quercus rubra,Picea abies,0.0,not separable,160,3
+Quercus rubra,Pinus contorta,0.0,separable: forest type,160,1
+Quercus rubra,Pinus nigra,0.0,separable: forest type,160,1
+Quercus robur,Betula pendula,0.0,not separable,190,5
+Quercus rubra,Pinus radiata,0.0,separable: country only,97,1
+Quercus rubra,Pinus resinosa,0.0,separable: country only,160,1
+Quercus rubra,Pinus sylvestris,0.0,not separable,160,3
+Quercus rubra,Populus deltoides,0.0,separable: forest type,58,1
+Quercus rubra,Populus tremuloides,0.0,separable: forest type,108,1
+Quercus rubra,Prunus avium,0.0,not separable,42,1
+Quercus rubra,Pseudotsuga menziesii,0.0,not separable,160,3
+Quercus rubra,Quercus faginea,0.0,separable: forest type,160,1
+Quercus rubra,Quercus ilex,0.0,separable: forest type,160,1
+Quercus rubra,Pinus pinaster,0.0,separable: forest type,103,1
+Quercus robur,Carpinus betulus,0.0,not separable,182,2
+Quercus robur,Corylus avellana,0.0,not separable,48,1
+Quercus robur,Crataegus monogyna,0.0,not separable,14,1
+Quercus robur,Fraxinus excelsior,0.0,not separable,94,4
+Quercus robur,Larix decidua,0.0,not separable,78,4
+Quercus robur,Picea abies,0.0,not separable,190,7
+Quercus robur,Pinus contorta,0.0,separable: forest type,190,1
+Quercus robur,Pinus nigra,0.0,separable: forest type,190,1
+Quercus robur,Pinus pinaster,0.0,separable: forest type,103,1
+Abies alba,Pinus radiata,0.0,separable: country only,97,1
+Quercus robur,Pinus resinosa,0.0,separable: country only,168,1
+Quercus robur,Pinus sylvestris,0.0,not separable,190,7
+Quercus robur,Populus deltoides,0.0,separable: forest type,58,1
+Abies alba,Pinus resinosa,0.0,separable: country only,106,1
+Quercus robur,Prunus avium,0.0,not separable,42,1
+Quercus robur,Pseudotsuga menziesii,0.0,not separable,190,4
+Quercus robur,Quercus faginea,0.0,separable: forest type,190,1
+Quercus robur,Quercus ilex,0.0,separable: forest type,190,1
+Quercus robur,Quercus petraea,0.0,not separable,190,2
+Quercus rubra,Abies alba,0.0,not separable,106,3
+Quercus robur,Pinus radiata,0.0,separable: country only,97,1
+Prunus avium,Pinus radiata,0.0,separable: country only,42,1
+Prunus avium,Pinus resinosa,0.0,separable: country only,42,1
+Prunus avium,Pinus sylvestris,0.0,not separable,42,1
+Prunus avium,Populus deltoides,0.0,separable: forest type,42,1
+Prunus avium,Populus tremuloides,0.0,separable: forest type,42,1
+Prunus avium,Pseudotsuga menziesii,0.0,not separable,42,1
+Prunus avium,Quercus faginea,0.0,separable: forest type,42,1
+Prunus avium,Quercus ilex,0.0,separable: forest type,42,1
+Prunus avium,Quercus petraea,0.0,not separable,42,1
+Quercus ilex,Fagus sylvatica,0.0,separable: forest type,299,1
+Prunus avium,Quercus rubra,0.0,not separable,42,1
+Pseudotsuga menziesii,Abies alba,0.0,not separable,106,4
+Pseudotsuga menziesii,Acer campestre,0.0,not separable,12,2
+Pseudotsuga menziesii,Acer pseudoplatanus,0.0,not separable,576,3
+Pseudotsuga menziesii,Carpinus betulus,0.0,not separable,182,2
+Pseudotsuga menziesii,Corylus avellana,0.0,separable: country only,48,1
+Pseudotsuga menziesii,Crataegus monogyna,0.0,separable: country only,14,1
+Pseudotsuga menziesii,Fagus sylvatica,0.0,not separable,618,4
+Pseudotsuga menziesii,Fraxinus excelsior,0.0,not separable,94,4
+Prunus avium,Quercus robur,0.0,not separable,42,1
+Populus tremuloides,Prunus avium,0.0,separable: forest type,42,1
+Populus tremuloides,Pseudotsuga menziesii,0.0,separable: forest type,108,1
+Populus tremuloides,Quercus faginea,0.0,separable: forest type,108,1
+Populus tremuloides,Quercus ilex,0.0,separable: forest type,108,1
+Populus tremuloides,Quercus petraea,0.0,separable: forest type,108,1
+Populus tremuloides,Quercus robur,0.0,separable: forest type,108,1
+Populus tremuloides,Quercus rubra,0.0,separable: forest type,108,1
+Prunus avium,Abies alba,0.0,not separable,42,1
+Prunus avium,Acer campestre,0.0,not separable,12,1
+Prunus avium,Pinus pinaster,0.0,separable: forest type,42,1
+Prunus avium,Acer saccharum,0.0,separable: country only,42,1
+Prunus avium,Betula pendula,0.0,not separable,42,1
+Prunus avium,Corylus avellana,0.0,separable: country only,42,1
+Prunus avium,Crataegus monogyna,0.0,separable: country only,14,1
+Prunus avium,Fagus sylvatica,0.0,not separable,42,1
+Prunus avium,Fraxinus excelsior,0.0,not separable,42,1
+Prunus avium,Larix decidua,0.0,not separable,42,1
+Prunus avium,Picea abies,0.0,not separable,42,1
+Prunus avium,Pinus contorta,0.0,separable: forest type,42,1
+Prunus avium,Pinus nigra,0.0,separable: forest type,42,1
+Prunus avium,Acer pseudoplatanus,0.0,not separable,42,1
+Quercus faginea,Picea abies,0.0,separable: forest type,1014,1
+Quercus faginea,Pinus contorta,0.0,separable: forest type,322,1
+Quercus faginea,Pinus pinaster,0.0,not separable,103,1
+Quercus faginea,Pinus radiata,0.0,separable: forest type,97,1
+Quercus faginea,Pinus resinosa,0.0,separable: forest type,168,1
+Quercus faginea,Pinus sylvestris,0.0,not separable,1014,1
+Quercus faginea,Populus tremuloides,0.0,separable: forest type,108,1
+Quercus faginea,Prunus avium,0.0,separable: forest type,42,1
+Quercus faginea,Pseudotsuga menziesii,0.0,separable: forest type,618,1
+Pseudotsuga menziesii,Larix decidua,0.0,not separable,78,4
+Quercus faginea,Quercus rubra,0.0,separable: forest type,160,1
+Quercus ilex,Abies alba,0.0,separable: forest type,106,1
+Quercus ilex,Acer campestre,0.0,separable: forest type,12,1
+Quercus ilex,Acer pseudoplatanus,0.0,separable: forest type,299,1
+Quercus ilex,Acer saccharum,0.0,separable: forest type,110,1
+Quercus ilex,Betula pendula,0.0,separable: forest type,299,1
+Quercus ilex,Carpinus betulus,0.0,separable: forest type,182,1
+Quercus ilex,Corylus avellana,0.0,separable: forest type,48,1
+Quercus ilex,Crataegus monogyna,0.0,separable: forest type,14,1
+Quercus faginea,Quercus robur,0.0,separable: forest type,190,1
+Pseudotsuga menziesii,Pinus contorta,0.0,separable: forest type,322,1
+Pseudotsuga menziesii,Pinus nigra,0.0,separable: forest type,464,1
+Pseudotsuga menziesii,Pinus pinaster,0.0,separable: forest type,103,1
+Pseudotsuga menziesii,Pinus radiata,0.0,separable: country only,97,1
+Pseudotsuga menziesii,Pinus resinosa,0.0,separable: country only,168,1
+Pseudotsuga menziesii,Populus deltoides,0.0,separable: forest type,58,1
+Pseudotsuga menziesii,Populus tremuloides,0.0,separable: forest type,108,1
+Pseudotsuga menziesii,Prunus avium,0.0,not separable,42,1
+Pseudotsuga menziesii,Quercus faginea,0.0,separable: forest type,618,1
+Quercus faginea,Larix decidua,0.0,separable: forest type,78,1
+Pseudotsuga menziesii,Quercus petraea,0.0,not separable,361,2
+Pseudotsuga menziesii,Quercus robur,0.0,not separable,190,4
+Quercus faginea,Abies alba,0.0,separable: forest type,106,1
+Quercus faginea,Acer campestre,0.0,separable: forest type,12,1
+Quercus faginea,Betula pendula,0.0,separable: forest type,572,1
+Quercus faginea,Carpinus betulus,0.0,separable: forest type,182,1
+Quercus faginea,Corylus avellana,0.0,separable: forest type,48,1
+Quercus faginea,Crataegus monogyna,0.0,separable: forest type,14,1
+Quercus faginea,Fagus sylvatica,0.0,separable: forest type,1014,1
+Quercus faginea,Fraxinus excelsior,0.0,separable: forest type,94,1
+Pseudotsuga menziesii,Quercus ilex,0.0,separable: forest type,299,1
+Betula pendula,Pinus pinaster,0.0,separable: forest type,103,1
+Betula pendula,Pinus radiata,0.0,separable: country only,97,1
+Betula pendula,Pinus resinosa,0.0,separable: country only,168,1
+Betula pendula,Populus deltoides,0.0,separable: country only,58,1
+Betula pendula,Populus tremuloides,0.0,separable: country only,108,1
+Betula pendula,Prunus avium,0.0,not separable,42,1
+Betula pendula,Pseudotsuga menziesii,0.0,not separable,572,4
+Betula pendula,Quercus faginea,0.0,separable: forest type,572,1
+Betula pendula,Quercus ilex,0.0,separable: forest type,299,1
+Pinus nigra,Pinus contorta,0.0,separable: forest type,322,1
+Betula pendula,Quercus rubra,0.0,not separable,160,3
+Carpinus betulus,Abies alba,0.0,not separable,106,2
+Carpinus betulus,Acer pseudoplatanus,0.0,not separable,182,2
+Carpinus betulus,Betula pendula,0.0,not separable,182,2
+Carpinus betulus,Corylus avellana,0.0,separable: country only,48,1
+Carpinus betulus,Crataegus monogyna,0.0,separable: country only,14,1
+Carpinus betulus,Fraxinus excelsior,0.0,not separable,94,2
+Carpinus betulus,Larix decidua,0.0,not separable,78,2
+Carpinus betulus,Picea abies,0.0,not separable,182,2
+Betula pendula,Quercus petraea,0.0,not separable,361,2
+Acer saccharum,Pinus radiata,0.0,separable: country only,97,1
+Acer saccharum,Pinus resinosa,0.0,not separable,110,1
+Acer saccharum,Pinus sylvestris,0.0,separable: country only,110,1
+Acer saccharum,Populus deltoides,0.0,separable: forest type,58,1
+Acer saccharum,Populus tremuloides,0.0,separable: forest type,108,1
+Acer saccharum,Prunus avium,0.0,separable: country only,42,1
+Acer saccharum,Pseudotsuga menziesii,0.0,separable: country only,110,1
+Acer saccharum,Quercus faginea,0.0,separable: forest type,110,1
+Acer saccharum,Quercus ilex,0.0,separable: forest type,110,1
+Betula pendula,Pinus nigra,0.0,separable: forest type,464,1
+Acer saccharum,Quercus robur,0.0,separable: country only,110,1
+Acer saccharum,Quercus rubra,0.0,separable: country only,110,1
+Betula pendula,Abies alba,0.0,not separable,106,5
+Betula pendula,Acer campestre,0.0,not separable,12,2
+Betula pendula,Carpinus betulus,0.0,not separable,182,2
+Betula pendula,Crataegus monogyna,0.0,separable: country only,14,1
+Betula pendula,Fraxinus excelsior,0.0,not separable,94,4
+Betula pendula,Larix decidua,0.0,not separable,78,4
+Betula pendula,Pinus contorta,0.0,separable: country only,322,1
+Acer saccharum,Quercus petraea,0.0,separable: country only,110,1
+Corylus avellana,Fraxinus excelsior,0.0,not separable,48,1
+Corylus avellana,Larix decidua,0.0,separable: country only,48,1
+Corylus avellana,Picea abies,0.0,separable: country only,48,1
+Corylus avellana,Pinus contorta,0.0,separable: forest type,48,1
+Corylus avellana,Pinus nigra,0.0,separable: forest type,48,1
+Corylus avellana,Pinus pinaster,0.0,separable: forest type,48,1
+Corylus avellana,Pinus radiata,0.0,separable: country only,48,1
+Corylus avellana,Pinus resinosa,0.0,separable: country only,48,1
+Corylus avellana,Pinus sylvestris,0.0,separable: country only,48,1
+Carpinus betulus,Pinus contorta,0.0,separable: forest type,182,1
+Corylus avellana,Populus tremuloides,0.0,separable: forest type,48,1
+Corylus avellana,Prunus avium,0.0,separable: country only,42,1
+Corylus avellana,Pseudotsuga menziesii,0.0,separable: country only,48,1
+Corylus avellana,Quercus faginea,0.0,separable: forest type,48,1
+Corylus avellana,Quercus ilex,0.0,separable: forest type,48,1
+Corylus avellana,Quercus petraea,0.0,separable: country only,48,1
+Corylus avellana,Quercus robur,0.0,not separable,48,1
+Corylus avellana,Quercus rubra,0.0,separable: country only,48,1
+Crataegus monogyna,Abies alba,0.0,separable: country only,14,1
+Corylus avellana,Populus deltoides,0.0,separable: forest type,48,1
+Carpinus betulus,Pinus nigra,0.0,separable: forest type,182,1
+Carpinus betulus,Pinus pinaster,0.0,separable: forest type,103,1
+Carpinus betulus,Pinus radiata,0.0,separable: country only,97,1
+Carpinus betulus,Pinus resinosa,0.0,separable: country only,168,1
+Carpinus betulus,Pinus sylvestris,0.0,not separable,182,2
+Carpinus betulus,Populus deltoides,0.0,separable: forest type,58,1
+Carpinus betulus,Populus tremuloides,0.0,separable: forest type,108,1
+Carpinus betulus,Pseudotsuga menziesii,0.0,not separable,182,2
+Carpinus betulus,Quercus faginea,0.0,separable: forest type,182,1
+Corylus avellana,Fagus sylvatica,0.0,separable: country only,48,1
+Carpinus betulus,Quercus petraea,0.0,not separable,182,2
+Carpinus betulus,Quercus robur,0.0,not separable,182,2
+Carpinus betulus,Quercus rubra,0.0,not separable,160,2
+Corylus avellana,Abies alba,0.0,separable: country only,48,1
+Corylus avellana,Acer campestre,0.0,not separable,12,1
+Corylus avellana,Acer saccharum,0.0,separable: country only,48,1
+Corylus avellana,Betula pendula,0.0,separable: country only,48,1
+Corylus avellana,Carpinus betulus,0.0,separable: country only,48,1
+Corylus avellana,Crataegus monogyna,0.0,not separable,14,1
+Carpinus betulus,Quercus ilex,0.0,separable: forest type,182,1
+Abies alba,Corylus avellana,0.0,separable: country only,48,1
+Abies alba,Crataegus monogyna,0.0,separable: country only,14,1
+Abies alba,Fagus sylvatica,0.0,not separable,106,4
+Abies alba,Fraxinus excelsior,0.0,not separable,94,4
+Abies alba,Larix decidua,0.0,not separable,78,4
+Abies alba,Pinus contorta,0.0,separable: country only,106,1
+Acer campestre,Carpinus betulus,0.0,not separable,12,2
+Acer campestre,Crataegus monogyna,0.0,not separable,12,1
+Acer campestre,Fagus sylvatica,0.0,not separable,12,2
+Acer saccharum,Pinus pinaster,0.0,separable: forest type,103,1
+Acer campestre,Larix decidua,0.0,not separable,12,2
+Acer campestre,Picea abies,0.0,not separable,12,2
+Abies alba,Pinus sylvestris,0.0,not separable,106,5
+Acer campestre,Pinus nigra,0.0,separable: forest type,12,1
+Acer campestre,Pinus pinaster,0.0,separable: forest type,12,1
+Acer campestre,Pinus radiata,0.0,separable: country only,12,1
+Acer campestre,Pinus resinosa,0.0,separable: country only,12,1
+Acer campestre,Pinus sylvestris,0.0,not separable,12,2
+Acer campestre,Populus deltoides,0.0,separable: forest type,12,1
+Acer campestre,Fraxinus excelsior,0.0,not separable,12,2
+Abies alba,Populus tremuloides,0.0,separable: country only,106,1
+Abies alba,Prunus avium,0.0,not separable,42,1
+Abies alba,Pseudotsuga menziesii,0.0,not separable,106,4
+Abies alba,Quercus faginea,0.0,separable: forest type,106,1
+Abies alba,Quercus ilex,0.0,separable: forest type,106,1
+Abies alba,Quercus petraea,0.0,not separable,106,2
+Abies alba,Quercus robur,0.0,not separable,106,5
+Abies alba,Quercus rubra,0.0,not separable,106,3
+Acer campestre,Abies alba,0.0,not separable,12,2
+Abies alba,Carpinus betulus,0.0,not separable,106,2
+Acer campestre,Acer saccharum,0.0,separable: country only,12,1
+Acer campestre,Betula pendula,0.0,not separable,12,2
+Acer pseudoplatanus,Larix decidua,0.0,not separable,78,3
+Quercus rubra,Acer campestre,0.0,not separable,12,2
+Acer campestre,Pinus contorta,0.0,separable: forest type,12,1
+Quercus rubra,Quercus robur,0.0,not separable,160,3
+Abies alba,Acer pseudoplatanus,0.0,not separable,106,3
+Abies alba,Acer saccharum,0.0,separable: country only,106,1
+Abies alba,Betula pendula,0.0,not separable,106,5
+Acer campestre,Acer pseudoplatanus,0.0,not separable,12,2
+Acer pseudoplatanus,Prunus avium,0.0,not separable,42,1
+Acer pseudoplatanus,Pseudotsuga menziesii,0.0,not separable,576,3
+Acer pseudoplatanus,Quercus faginea,0.0,separable: forest type,576,1
+Acer pseudoplatanus,Quercus ilex,0.0,separable: forest type,299,1
+Acer pseudoplatanus,Quercus petraea,0.0,not separable,361,2
+Acer pseudoplatanus,Quercus robur,0.0,not separable,190,3
+Acer saccharum,Abies alba,0.0,separable: country only,106,1
+Acer saccharum,Acer campestre,0.0,separable: country only,12,1
+Acer saccharum,Acer pseudoplatanus,0.0,separable: country only,110,1
+Acer campestre,Populus tremuloides,0.0,separable: forest type,12,1
+Acer saccharum,Carpinus betulus,0.0,separable: country only,110,1
+Acer saccharum,Corylus avellana,0.0,separable: country only,48,1
+Acer saccharum,Crataegus monogyna,0.0,separable: country only,14,1
+Acer saccharum,Fagus sylvatica,0.0,separable: country only,110,1
+Acer saccharum,Fraxinus excelsior,0.0,separable: country only,94,1
+Acer saccharum,Larix decidua,0.0,separable: country only,78,1
+Acer saccharum,Picea abies,0.0,separable: country only,110,1
+Acer saccharum,Pinus contorta,0.0,separable: forest type,110,1
+Acer saccharum,Pinus nigra,0.0,separable: forest type,110,1
+Acer saccharum,Betula pendula,0.0,separable: country only,110,1
+Acer campestre,Prunus avium,0.0,not separable,12,1
+Acer campestre,Pseudotsuga menziesii,0.0,not separable,12,2
+Acer campestre,Quercus faginea,0.0,separable: forest type,12,1
+Acer campestre,Quercus ilex,0.0,separable: forest type,12,1
+Acer campestre,Quercus robur,0.0,not separable,12,2
+Acer campestre,Quercus rubra,0.0,not separable,12,2
+Acer pseudoplatanus,Abies alba,0.0,not separable,106,3
+Acer pseudoplatanus,Carpinus betulus,0.0,not separable,182,2
+Acer pseudoplatanus,Corylus avellana,0.0,not separable,48,1
+Acer pseudoplatanus,Populus tremuloides,0.0,separable: forest type,108,1
+Abies alba,Pinus pinaster,0.0,separable: forest type,103,1
+Acer pseudoplatanus,Picea abies,0.0,not separable,576,3
+Acer pseudoplatanus,Pinus contorta,0.0,separable: forest type,322,1
+Acer pseudoplatanus,Pinus nigra,0.0,separable: forest type,464,1
+Acer pseudoplatanus,Pinus pinaster,0.0,separable: forest type,103,1
+Acer pseudoplatanus,Pinus radiata,0.0,separable: country only,97,1
+Acer pseudoplatanus,Pinus resinosa,0.0,separable: country only,168,1
+Acer pseudoplatanus,Pinus sylvestris,0.0,not separable,576,3
+Acer pseudoplatanus,Populus deltoides,0.0,separable: forest type,58,1
+Acer pseudoplatanus,Crataegus monogyna,0.0,not separable,14,1
+Pinus contorta,Acer campestre,0.0,separable: forest type,12,1
+Pinus contorta,Acer saccharum,0.0,separable: forest type,110,1
+Pinus contorta,Carpinus betulus,0.0,separable: forest type,182,1
+Pinus contorta,Corylus avellana,0.0,separable: forest type,48,1
+Pinus contorta,Crataegus monogyna,0.0,separable: forest type,14,1
+Pinus contorta,Fagus sylvatica,0.0,separable: forest type,322,1
+Pinus contorta,Fraxinus excelsior,0.0,separable: country only,94,1
+Pinus contorta,Larix decidua,0.0,separable: forest type,78,1
+Pinus contorta,Picea abies,0.0,separable: country only,322,1
+Crataegus monogyna,Acer campestre,0.0,not separable,12,1
+Pinus contorta,Pinus pinaster,0.0,separable: forest type,103,1
+Pinus contorta,Pinus radiata,0.0,separable: forest type,97,1
+Pinus contorta,Populus deltoides,0.0,not separable,58,1
+Pinus contorta,Populus tremuloides,0.0,not separable,108,1
+Pinus contorta,Prunus avium,0.0,separable: forest type,42,1
+Pinus contorta,Pseudotsuga menziesii,0.0,separable: forest type,322,1
+Pinus contorta,Quercus faginea,0.0,separable: forest type,322,1
+Pinus contorta,Quercus ilex,0.0,separable: forest type,299,1
+Pinus contorta,Quercus petraea,0.0,separable: forest type,322,1
+Pinus contorta,Pinus nigra,0.0,separable: forest type,322,1
+Larix decidua,Quercus rubra,0.0,not separable,78,3
+Picea abies,Abies alba,0.0,not separable,106,5
+Picea abies,Acer pseudoplatanus,0.0,not separable,576,3
+Picea abies,Acer saccharum,0.0,separable: country only,110,1
+Picea abies,Carpinus betulus,0.0,not separable,182,2
+Picea abies,Corylus avellana,0.0,separable: country only,48,1
+Picea abies,Crataegus monogyna,0.0,separable: country only,14,1
+Picea abies,Fraxinus excelsior,0.0,not separable,94,4
+Picea abies,Larix decidua,0.0,not separable,78,4
+Pinus contorta,Abies alba,0.0,separable: country only,106,1
+Picea abies,Pinus pinaster,0.0,separable: forest type,103,1
+Picea abies,Pinus resinosa,0.0,separable: country only,168,1
+Picea abies,Pinus sylvestris,0.0,not separable,1595,8
+Picea abies,Populus deltoides,0.0,separable: country only,58,1
+Picea abies,Populus tremuloides,0.0,separable: country only,108,1
+Picea abies,Quercus faginea,0.0,separable: forest type,1014,1
+Picea abies,Quercus ilex,0.0,separable: forest type,299,1
+Picea abies,Quercus robur,0.0,not separable,190,7
+Picea abies,Quercus rubra,0.0,not separable,160,3
+Picea abies,Pinus nigra,0.0,separable: forest type,464,1
+Pinus nigra,Prunus avium,0.0,separable: forest type,42,1
+Pinus nigra,Pseudotsuga menziesii,0.0,separable: forest type,464,1
+Pinus nigra,Quercus petraea,0.0,separable: forest type,361,1
+Pinus nigra,Quercus rubra,0.0,separable: forest type,160,1
+Pinus pinaster,Abies alba,0.0,separable: forest type,103,1
+Pinus pinaster,Acer campestre,0.0,separable: forest type,12,1
+Pinus pinaster,Acer pseudoplatanus,0.0,separable: forest type,103,1
+Pinus pinaster,Acer saccharum,0.0,separable: forest type,103,1
+Pinus pinaster,Betula pendula,0.0,separable: forest type,103,1
+Pinus contorta,Quercus robur,0.0,separable: forest type,190,1
+Pinus pinaster,Corylus avellana,0.0,separable: forest type,48,1
+Pinus pinaster,Crataegus monogyna,0.0,separable: forest type,14,1
+Pinus pinaster,Fagus sylvatica,0.0,separable: forest type,103,1
+Pinus pinaster,Fraxinus excelsior,0.0,separable: forest type,94,1
+Pinus pinaster,Larix decidua,0.0,separable: forest type,78,1
+Pinus pinaster,Picea abies,0.0,separable: forest type,103,1
+Pinus pinaster,Pinus contorta,0.0,separable: forest type,103,1
+Pinus pinaster,Pinus radiata,0.0,separable: forest type,97,1
+Pinus pinaster,Pinus resinosa,0.0,separable: forest type,103,1
+Pinus pinaster,Carpinus betulus,0.0,separable: forest type,103,1
+Pinus contorta,Quercus rubra,0.0,separable: forest type,160,1
+Pinus nigra,Abies alba,0.0,separable: forest type,106,1
+Pinus nigra,Acer campestre,0.0,separable: forest type,12,1
+Pinus nigra,Acer pseudoplatanus,0.0,separable: forest type,464,1
+Pinus nigra,Acer saccharum,0.0,separable: forest type,110,1
+Pinus nigra,Betula pendula,0.0,separable: forest type,464,1
+Pinus nigra,Carpinus betulus,0.0,separable: forest type,182,1
+Pinus nigra,Corylus avellana,0.0,separable: forest type,48,1
+Pinus nigra,Crataegus monogyna,0.0,separable: forest type,14,1
+Pinus nigra,Populus tremuloides,0.0,separable: forest type,108,1
+Pinus nigra,Fraxinus excelsior,0.0,separable: forest type,94,1
+Pinus nigra,Larix decidua,0.0,separable: forest type,78,1
+Pinus nigra,Picea abies,0.0,separable: forest type,464,1
+Abies alba,Populus deltoides,0.0,separable: country only,58,1
+Pinus nigra,Pinus pinaster,0.0,not separable,103,1
+Pinus nigra,Pinus radiata,0.0,separable: forest type,97,1
+Pinus nigra,Pinus resinosa,0.0,separable: forest type,168,1
+Pinus nigra,Pinus sylvestris,0.0,not separable,464,1
+Pinus nigra,Populus deltoides,0.0,separable: forest type,58,1
+Pinus nigra,Fagus sylvatica,0.0,separable: forest type,464,1
+Crataegus monogyna,Quercus ilex,0.0,separable: forest type,14,1
+Crataegus monogyna,Quercus petraea,0.0,separable: country only,14,1
+Crataegus monogyna,Quercus robur,0.0,not separable,14,1
+Crataegus monogyna,Quercus rubra,0.0,separable: country only,14,1
+Fagus sylvatica,Acer saccharum,0.0,separable: country only,110,1
+Fagus sylvatica,Betula pendula,0.0,not separable,572,4
+Fagus sylvatica,Corylus avellana,0.0,separable: country only,48,1
+Fagus sylvatica,Crataegus monogyna,0.0,separable: country only,14,1
+Fagus sylvatica,Picea abies,0.0,not separable,1167,4
+Larix decidua,Quercus robur,0.0,not separable,78,4
+Fagus sylvatica,Pinus nigra,0.0,separable: forest type,464,1
+Fagus sylvatica,Pinus pinaster,0.0,separable: forest type,103,1
+Fagus sylvatica,Pinus radiata,0.0,separable: country only,97,1
+Fagus sylvatica,Pinus resinosa,0.0,separable: country only,168,1
+Fagus sylvatica,Pinus sylvestris,0.0,not separable,1167,4
+Fagus sylvatica,Populus deltoides,0.0,separable: forest type,58,1
+Fagus sylvatica,Populus tremuloides,0.0,separable: forest type,108,1
+Fagus sylvatica,Quercus faginea,0.0,separable: forest type,1014,1
+Fagus sylvatica,Quercus ilex,0.0,separable: forest type,299,1
+Fagus sylvatica,Pinus contorta,0.0,separable: forest type,322,1
+Crataegus monogyna,Acer pseudoplatanus,0.0,not separable,14,1
+Crataegus monogyna,Acer saccharum,0.0,separable: country only,14,1
+Crataegus monogyna,Betula pendula,0.0,separable: country only,14,1
+Crataegus monogyna,Carpinus betulus,0.0,separable: country only,14,1
+Crataegus monogyna,Corylus avellana,0.0,not separable,14,1
+Crataegus monogyna,Fagus sylvatica,0.0,separable: country only,14,1
+Crataegus monogyna,Fraxinus excelsior,0.0,not separable,14,1
+Crataegus monogyna,Larix decidua,0.0,separable: country only,14,1
+Crataegus monogyna,Picea abies,0.0,separable: country only,14,1
+Crataegus monogyna,Quercus faginea,0.0,separable: forest type,14,1
+Crataegus monogyna,Pinus nigra,0.0,separable: forest type,14,1
+Crataegus monogyna,Pinus pinaster,0.0,separable: forest type,14,1
+Crataegus monogyna,Pinus radiata,0.0,separable: country only,14,1
+Crataegus monogyna,Pinus resinosa,0.0,separable: country only,14,1
+Crataegus monogyna,Pinus sylvestris,0.0,separable: country only,14,1
+Crataegus monogyna,Populus deltoides,0.0,separable: forest type,14,1
+Crataegus monogyna,Populus tremuloides,0.0,separable: forest type,14,1
+Crataegus monogyna,Prunus avium,0.0,separable: country only,14,1
+Crataegus monogyna,Pseudotsuga menziesii,0.0,separable: country only,14,1
+Crataegus monogyna,Pinus contorta,0.0,separable: forest type,14,1
+Larix decidua,Acer pseudoplatanus,0.0,not separable,78,3
+Larix decidua,Betula pendula,0.0,not separable,78,4
+Larix decidua,Carpinus betulus,0.0,not separable,78,2
+Larix decidua,Corylus avellana,0.0,separable: country only,48,1
+Larix decidua,Crataegus monogyna,0.0,separable: country only,14,1
+Larix decidua,Fraxinus excelsior,0.0,not separable,78,4
+Larix decidua,Picea abies,0.0,not separable,78,4
+Larix decidua,Pinus contorta,0.0,separable: forest type,78,1
+Larix decidua,Pinus nigra,0.0,separable: forest type,78,1
+Fraxinus excelsior,Abies alba,0.0,not separable,94,4
+Larix decidua,Pinus radiata,0.0,separable: country only,78,1
+Larix decidua,Pinus resinosa,0.0,separable: country only,78,1
+Larix decidua,Pinus sylvestris,0.0,not separable,78,4
+Larix decidua,Populus deltoides,0.0,separable: forest type,58,1
+Larix decidua,Populus tremuloides,0.0,separable: forest type,78,1
+Larix decidua,Prunus avium,0.0,not separable,42,1
+Larix decidua,Quercus faginea,0.0,separable: forest type,78,1
+Larix decidua,Quercus ilex,0.0,separable: forest type,78,1
+Larix decidua,Quercus petraea,0.0,not separable,78,2
+Larix decidua,Pinus pinaster,0.0,separable: forest type,78,1
+Fraxinus excelsior,Acer campestre,0.0,not separable,12,2
+Fraxinus excelsior,Acer saccharum,0.0,separable: country only,94,1
+Fraxinus excelsior,Crataegus monogyna,0.0,not separable,14,1
+Fraxinus excelsior,Larix decidua,0.0,not separable,78,4
+Fraxinus excelsior,Picea abies,0.0,not separable,94,4
+Fraxinus excelsior,Pinus contorta,0.0,separable: country only,94,1
+Fraxinus excelsior,Pinus nigra,0.0,separable: forest type,94,1
+Fraxinus excelsior,Pinus pinaster,0.0,separable: forest type,94,1
+Fraxinus excelsior,Pinus radiata,0.0,separable: country only,94,1
+Larix decidua,Acer campestre,0.0,not separable,12,2
+Fraxinus excelsior,Pinus sylvestris,0.0,not separable,94,4
+Fraxinus excelsior,Populus deltoides,0.0,separable: country only,58,1
+Fraxinus excelsior,Populus tremuloides,0.0,separable: country only,94,1
+Fraxinus excelsior,Prunus avium,0.0,not separable,42,1
+Fraxinus excelsior,Pseudotsuga menziesii,0.0,not separable,94,4
+Fraxinus excelsior,Quercus faginea,0.0,separable: forest type,94,1
+Fraxinus excelsior,Quercus ilex,0.0,separable: forest type,94,1
+Fraxinus excelsior,Quercus petraea,0.0,not separable,94,2
+Fraxinus excelsior,Quercus robur,0.0,not separable,94,4
+Fraxinus excelsior,Quercus rubra,0.0,not separable,94,3
+Fraxinus excelsior,Pinus resinosa,0.0,separable: country only,94,1

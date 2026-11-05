@@ -1,0 +1,5 @@
+statistic,value,setting
+eta_squared_height_by_species,0.5230866339187862,"one-way ANOVA, 33 species, all dev trees"
+RF_balanced_accuracy_height_only,0.07172013938870499,"5-fold stratified, no shuffle (sklearn default; value cited in thesis)"
+RF_balanced_accuracy_height_only,0.08659978476549068,"5-fold stratified, shuffled (random_state=42)"
+chance_balanced_accuracy,0.030303030303030304,1/33

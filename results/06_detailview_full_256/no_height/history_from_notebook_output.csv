@@ -1,0 +1,5 @@
+epoch,val_oa,val_bal,source
+12,0.775,0.815,checkpoint backup on Kaggle (history ends here)
+13,0.794,0.791,resumed run; saved as best-OA checkpoint
+14,0.783,0.795,resumed run
+15,0.781,0.778,resumed run

@@ -1,0 +1,3 @@
+arm,checkpoint_epoch,OA,Bal_Acc,Precision,F1
+no_height,13,0.794,0.791,0.695,0.726
+with_height,14,0.799,0.802,0.698,0.732

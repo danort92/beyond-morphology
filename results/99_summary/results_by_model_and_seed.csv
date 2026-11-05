@@ -1,0 +1,15 @@
+model,seed,history,bal_at_best_bal,oa_at_best_bal,best_oa,bal_at_best_oa,epochs_run,best_bal_epoch,best_oa_epoch
+01_full_256,42,truncated at best epoch,,,0.796,0.671,,,
+02_full_512_baseline,1,complete,0.7356,0.8068,0.816,,20.0,19.0,20.0
+02_full_512_baseline,2,complete,0.7576,0.8378,0.8378,0.7576,19.0,14.0,14.0
+02_full_512_baseline,42,truncated at best epoch,0.752,0.839,0.845,,,,
+03a_subset_plain,42,truncated at best epoch,0.586,0.795,,,,,
+03b_subset_weighted,1,complete,0.7294,0.8095,0.8288,,18.0,13.0,16.0
+03b_subset_weighted,2,complete,0.7687,0.8174,0.8314,,20.0,18.0,20.0
+03b_subset_weighted,42,truncated at best epoch,0.748,0.803,,,,,
+04_regional,1,complete,0.7889,0.8472,0.8648,,19.0,14.0,18.0
+04_regional,2,complete,0.7762,0.8323,0.849,,20.0,15.0,18.0
+04_regional,42,truncated at best epoch,0.784,0.851,,,,,
+05_height_simpleview,1,complete,0.7576,0.8338,0.8367,,20.0,18.0,16.0
+05_height_simpleview,2,complete,0.7519,0.8235,0.8361,,20.0,16.0,20.0
+05_height_simpleview,42,truncated at best epoch,0.739,0.825,,,,,

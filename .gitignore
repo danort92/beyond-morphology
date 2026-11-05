@@ -1,0 +1,7 @@
+*.pth
+*.pt
+*.laz
+*.las
+__pycache__/
+.ipynb_checkpoints/
+/kaggle/

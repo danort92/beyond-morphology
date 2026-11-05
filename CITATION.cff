@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the thesis."
+title: "Beyond Morphology: Regional and Structural Side Information for Tree Species Classification from Proximally Sensed Laser Scanning Data"
+type: software
+authors:
+  - family-names: Ortelli
+    given-names: Danilo
+repository-code: "https://github.com/danort92/beyond-morphology"
+preferred-citation:
+  type: thesis
+  title: "Beyond Morphology: Regional and Structural Side Information for Tree Species Classification from Proximally Sensed Laser Scanning Data"
+  authors:
+    - family-names: Ortelli
+      given-names: Danilo
+  thesis-type: "MSc thesis, Responsible AI"
+  institution:
+    name: "OPIT – Open Institute of Technology"
+  year: 2026
