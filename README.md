@@ -46,7 +46,7 @@ The notebooks were run on Kaggle with a GPU (training) and expect Kaggle paths. 
 setup, data, stratified split, point-cloud projections, dataset and dataloaders, model, training utilities,
 training, evaluation; the analysis sections follow.
 
-1. Get **FOR-species20K** (Puliti et al., 2025): the development set point clouds, `tree_metadata_dev.csv`
+1. Get **FOR-species20K** from [Zenodo](https://zenodo.org/records/13255198) (`dev.zip` and `tree_metadata_dev.csv`),
    and the per-dataset geographic metadata `dataset_geographic_metadata.csv` (forest type and country).
 2. In the setup cell, set `BASE_DIR` (data) and `OUT_DIR` (checkpoints and outputs), then the experiment flags:
    `TRAIN_SEED` (42, 1 or 2), `CLASS_WEIGHTING` (notebook 03), `USE_HEIGHT` (notebook 06).
@@ -79,7 +79,9 @@ of Chapter 3 (351 pairs, 128 inseparable, η² = 0.52, height-only random forest
   include a copy of the functions used. The model differs from that reference: a full ResNet-18 pretrained on ImageNet,
   with per-view logits averaged in the shape-only baseline.
 - **DetailView:** the model and projections in notebook 06 are copied from [JulFrey/DetailView](https://github.com/JulFrey/DetailView) (Frey et al.).
-- **Data:** FOR-species20K is not redistributed here. Please cite Puliti et al. (2025) when using it.
+- **Data:** FOR-species20K ([Zenodo](https://zenodo.org/records/13255198)) is not redistributed here. When using it, cite
+  Puliti et al. (2025), *Benchmarking tree species classification from proximally-sensed laser scanning data:
+  introducing the FOR-species20K dataset*, Methods in Ecology and Evolution, https://doi.org/10.1111/2041-210X.14503.
 
 ## Citation
 
