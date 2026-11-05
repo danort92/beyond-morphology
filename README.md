@@ -39,6 +39,7 @@ Per-seed values and run details are in [`results`](results).
 | `notebooks/06_detailview_full_256` | DetailView with and without its height branch (`USE_HEIGHT`) | RQ2 check |
 | `results` | Per-run metrics, histories, validation predictions and figures | Tables 4.1–4.6 |
 | `figures` | The figures of the thesis, by figure number | |
+| `data` | Country, region and forest type of each dataset, joined to the tree metadata by `dataset` | |
 
 ## Running the notebooks
 
@@ -47,7 +48,8 @@ setup, data, stratified split, point-cloud projections, dataset and dataloaders,
 training, evaluation; the analysis sections follow.
 
 1. Get **FOR-species20K** from [Zenodo](https://zenodo.org/records/13255198) (`dev.zip` and `tree_metadata_dev.csv`),
-   and the per-dataset geographic metadata `dataset_geographic_metadata.csv` (forest type and country).
+   and put [`data/dataset_geographic_metadata.csv`](data/dataset_geographic_metadata.csv) (country, region and forest type
+   of each of the 16 datasets with geographic metadata, provided by WSL) in the same folder.
 2. In the setup cell, set `BASE_DIR` (data) and `OUT_DIR` (checkpoints and outputs), then the experiment flags:
    `TRAIN_SEED` (42, 1 or 2), `CLASS_WEIGHTING` (notebook 03), `USE_HEIGHT` (notebook 06).
    `RUN_MODE = 'train'` trains from scratch, `'resume'` continues from a checkpoint, `'eval'` only evaluates.

@@ -1,0 +1,17 @@
+dataset,Country,Region,Forest type
+Weiser_2022a,Germany,Baden-Wurttemberg,temperate
+Weiser_2022b,Germany,Baden-Wurttemberg,temperate
+Owen_2021,Spain,Segovia,Mediterranean
+Saarinen_2021,Finland,,boreal
+Calders_2022,UK,Oxford,temperate
+Xi_2020a,Canada,,boreal
+Seidl_2021,USA and Germany,,temperate
+Frey_2022,Germany,,temperate
+Xi_2020b,Canada,,temperate
+VanDeBerge_2021,Belgium,Flanders,temperate
+LAUTx,Austria,,temperate
+FORinstance_NIBIO,Norway,,boreal
+FORinstance_SCION,New Zealand,,temperate
+FORinstance_CULS,Czech Republic,,temperate
+Puliti_a,Norway,,boreal
+Puliti_b,Norway,,boreal
