@@ -56,6 +56,11 @@ training, evaluation; the analysis sections follow.
    - **04** reads the confused-pairs table of **03** (`CLASS_WEIGHTING = True`);
    - **05** reads the per-epoch history of **02**.
 
+**Checkpoint selection.** Notebooks 01, 02 and 06 save the checkpoint with the best overall accuracy, the metric of the
+FOR-species20K leaderboard, used to position the baseline against the benchmark. Notebooks 03, 04 and 05 save it on
+balanced accuracy, the metric of every comparison in the thesis. Where a comparison involves 02 or 06, balanced accuracy
+is read at its best epoch from the training history, for both models alike, so no weights are saved for that epoch.
+
 `00_dataset_analysis` needs only the metadata, except its Section 5 (tree silhouettes), which reads the point clouds.
 Training cells are skipped on CPU. Main dependencies are listed in `requirements.txt`.
 
