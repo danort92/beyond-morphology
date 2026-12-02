@@ -1,0 +1,30 @@
+{
+  "title": "Beyond Morphology: code and results for regional and structural side information in LiDAR tree species classification",
+  "upload_type": "software",
+  "description": "Code, per-run results and figures for the MSc thesis \"Beyond Morphology: Regional and Structural Side Information for Tree Species Classification from Proximally Sensed Laser Scanning Data\" (OPIT, in collaboration with WSL) and the derived preprint. SimpleView and DetailView experiments on FOR-species20K: geographic separability analysis of species pairs, forest type and country embeddings, and tree height injection. The repository is MIT-licensed except notebooks/06_detailview_full_256, which contains code adapted from JulFrey/DetailView and is GPL-3.0. FOR-species20K data are not included.",
+  "creators": [
+    {
+      "name": "Ortelli, Danilo",
+      "affiliation": "OPIT - Open Institute of Technology",
+      "orcid": "0009-0008-4308-2583"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "tree species classification",
+    "LiDAR",
+    "laser scanning",
+    "point clouds",
+    "FOR-species20K",
+    "side information",
+    "shortcut learning",
+    "deep learning"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1111/2041-210X.14503",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}

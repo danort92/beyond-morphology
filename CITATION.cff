@@ -5,6 +5,8 @@ type: software
 authors:
   - family-names: Ortelli
     given-names: Danilo
+    orcid: "https://orcid.org/0009-0008-4308-2583"
+license: MIT
 repository-code: "https://github.com/danort92/beyond-morphology"
 preferred-citation:
   type: thesis
@@ -12,6 +14,7 @@ preferred-citation:
   authors:
     - family-names: Ortelli
       given-names: Danilo
+      orcid: "https://orcid.org/0009-0008-4308-2583"
   thesis-type: "MSc thesis, Responsible AI"
   institution:
     name: "OPIT – Open Institute of Technology"
