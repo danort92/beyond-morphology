@@ -7,6 +7,7 @@ authors:
     given-names: Danilo
     orcid: "https://orcid.org/0009-0008-4308-2583"
 license: MIT
+doi: "10.5281/zenodo.24762265"
 repository-code: "https://github.com/danort92/beyond-morphology"
 preferred-citation:
   type: thesis

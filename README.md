@@ -1,5 +1,7 @@
 # Beyond Morphology
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762265.svg)](https://doi.org/10.5281/zenodo.24762265)
+
 Code and results for the MSc thesis **"Beyond Morphology: Regional and Structural Side Information for Tree Species
 Classification from Proximally Sensed Laser Scanning Data"**, by Danilo Ortelli: MSc in Responsible AI, OPIT, in
 collaboration with WSL (Swiss Federal Institute for Forest, Snow and Landscape Research).
