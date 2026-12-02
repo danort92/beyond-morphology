@@ -19,8 +19,8 @@ model is trained with three seeds (42, 1, 2) on the same split and compared seed
 | Question | Model | Balanced accuracy, mean of 3 seeds | Change |
 |---|---|---|---|
 | RQ1 | SimpleView, regional subset (27 species): shape only → + forest type and country | 74.9% → 78.3% | +3.4 ± 2.6 points, positive in every seed |
-| RQ2 | SimpleView, full dataset (33 species): shape only → + height | 74.8% → 75.0% | +0.1 ± 1.9 points, sign changes across seeds |
-| RQ2, check | DetailView, full dataset, 256 px, one run: shape only → + height | 81.5% → 80.2% | no gain |
+| RQ2 | SimpleView, full dataset (33 species): shape only → + height | 74.8% → 75.0% | +0.1 ± 1.8 points, sign changes across seeds |
+| RQ2, check | DetailView, full dataset, 256 px, one run: shape only → + height | 79.1% → 80.2% | +1.1 points at the saved (best-OA) checkpoint of both arms, −1.3 if the shape-only arm is read at its best-BA epoch (81.5%): no reliable gain |
 
 The regional gain falls on species pairs that region can separate. In the regional subset, however, region is
 confounded with the source dataset, so the gain cannot yet be attributed to where species actually grow.
@@ -40,6 +40,7 @@ Per-seed values and run details are in [`results`](results).
 | `results` | Per-run metrics, histories, validation predictions and figures | Tables 4.1–4.6 |
 | `figures` | The figures of the thesis, by figure number | |
 | `data` | Country, region and forest type of each dataset, joined to the tree metadata by `dataset` | |
+| `preprint` | Vector Fig. 2, 4, 5 of the TechRxiv preprint and the script that draws them from the data and `results` | |
 
 ## Running the notebooks
 
@@ -72,7 +73,7 @@ Every notebook was run end to end on a synthetic stand-in of the dataset: the re
 for a small sample of trees, one epoch, CPU, no pretrained weights. This checks that the notebooks run without errors
 and that the hand-offs between them work; it does not reproduce the results, which come from the full Kaggle runs
 in `results`. `00_dataset_analysis` uses only the metadata for its numbers, and its run here reproduces the figures
-of Chapter 3 (351 pairs, 128 inseparable, η² = 0.52, height-only random forest 7.2% balanced accuracy).
+of Chapter 3 (351 pairs, 128 inseparable, η² = 0.52, height-only random forest 7.2% balanced accuracy: 300 trees, no class weighting, stratified five-fold CV without shuffling; 8.7% with shuffled folds).
 
 ## External code and data
 
@@ -80,7 +81,7 @@ of Chapter 3 (351 pairs, 128 inseparable, η² = 0.52, height-only random forest
   (Allen et al., 2023, *Methods in Ecology and Evolution* 14(7): 1657–1667): notebook 01 clones it, notebooks 02–05
   include a copy of the functions used. The model differs from that reference: a full ResNet-18 pretrained on ImageNet,
   with per-view logits averaged in the shape-only baseline.
-- **DetailView:** the model and projections in notebook 06 are copied from [JulFrey/DetailView](https://github.com/JulFrey/DetailView) (Frey et al.).
+- **DetailView:** the model and projections in notebook 06 are adapted from [JulFrey/DetailView](https://github.com/JulFrey/DetailView) (Frey et al.), commit `718d55b`. That code is GPL-3.0, so notebook 06 is too (see License).
 - **Data:** FOR-species20K ([Zenodo](https://zenodo.org/records/13255198)) is not redistributed here. When using it, cite
   Puliti et al. (2025), *Benchmarking tree species classification from proximally-sensed laser scanning data:
   introducing the FOR-species20K dataset*, Methods in Ecology and Evolution, https://doi.org/10.1111/2041-210X.14503.
@@ -91,4 +92,7 @@ See [`CITATION.cff`](CITATION.cff).
 
 ## License
 
-To be defined.
+The code in this repository is released under the [MIT License](LICENSE), except
+`notebooks/06_detailview_full_256/`, which contains code adapted from JulFrey/DetailView and is released under the
+[GNU General Public License v3.0](notebooks/06_detailview_full_256/LICENSE).
+The FOR-species20K data are not included and remain under the terms set by their authors.
